@@ -30,6 +30,8 @@ An interactive dashboard built with Python, Pandas, Streamlit and Plotly to anal
 
 \- Sales peak in the last months of each year and dip early in the year, which suggests seasonality
 
+\- The best-selling product is PRODUCT NAME, with about $X in sales
+
 
 
 \## Tech stack
